@@ -1,0 +1,142 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+html {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+body {
+  color: #000;
+}
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+
+.card {
+  background: rgb(110, 249, 163);
+  width: 600px;
+  max-width: 100%;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.filters button {
+  margin-right: 8px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #eee;
+  transition: all 0.2s ease;
+}
+
+.filters button:hover {
+  transform: translateY(-2px);
+  background: #ddd;
+}
+
+.filters .active {
+  background: #667eea;
+  color: white;
+}
+
+.toggle {
+  font-size: 14px;
+}
+
+.studentList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.studentRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9f9f9;
+  margin-bottom: 10px;
+  padding: 15px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.studentRow:hover {
+  transform: scale(1.02);
+  background: #f1f1f1;
+}
+
+.studentRow.selected {
+  background: #e6e9ff;
+  border: 2px solid #667eea;
+}
+
+.studentRow h3 {
+  margin: 0;
+}
+
+.studentRow p {
+  margin: 4px 0 0 0;
+  font-size: 13px;
+  color: #666;
+}
+
+.badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.badge.green {
+  background: #d4f8e8;
+  color: #0a8754;
+}
+
+.badge.red {
+  background: #ffd6d6;
+  color: #c1121f;
+}
